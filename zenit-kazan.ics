@@ -1,0 +1,347 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//zenit-kazan-calendar//Zenit-Kazan volleyball//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Зенит-Казань — матчи
+X-WR-CALDESC:Календарь матчей ВК «Зенит-Казан
+ ь». Обновляется раз в неделю.
+X-WR-TIMEZONE:Europe/Moscow
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:sl2027-r14@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20261217T160000Z
+DTEND:20261217T180000Z
+SUMMARY:🏐 🏠 Зенит-Казань — Факел Ямал (Нов
+ ый Уренгой)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперлига\, 14 тур\nНачало: 19:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r15@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20261220T120000Z
+DTEND:20261220T140000Z
+SUMMARY:🏐 🏠 Зенит-Казань — Газпром-Югра (С
+ ургут)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперлига\, 15 тур\nНачало: 15:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc2026-sf@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20261226T130000Z
+DTEND:20261226T150000Z
+SUMMARY:🏐 🏠 Зенит-Казань — Белогорье (Белг
+ ород)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперкубок России 2026\, полуфинал\n
+ Начало: 16:00 МСК\nИсточник: zenit-kazan.com/statistics/
+ games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r16@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270108T160000Z
+DTEND:20270108T180000Z
+SUMMARY:🏐 🏠 Зенит-Казань — Зенит (Санкт-Пе
+ тербург)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперлига\, 16 тур\nНачало: 19:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r17@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270112T160000Z
+DTEND:20270112T180000Z
+SUMMARY:🏐 🏠 Зенит-Казань — Оренбуржье (Оре
+ нбург)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперлига\, 17 тур\nНачало: 19:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r18@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270118T160000Z
+DTEND:20270118T180000Z
+SUMMARY:🏐 🏠 Зенит-Казань — Динамо-ЛО (Сосн
+ овый Бор)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперлига\, 18 тур\nНачало: 19:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r19@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270121T160000Z
+DTEND:20270121T180000Z
+SUMMARY:🏐 🏠 Зенит-Казань — Нова (Новокуйбы
+ шевск)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперлига\, 19 тур\nНачало: 19:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r20@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270203T160000Z
+DTEND:20270203T180000Z
+SUMMARY:🏐 🏠 Зенит-Казань — Енисей (Красноя
+ рск)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперлига\, 20 тур\nНачало: 19:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r21@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270207T160000Z
+DTEND:20270207T180000Z
+SUMMARY:🏐 🏠 Зенит-Казань — Динамо (Москва)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперлига\, 21 тур\nНачало: 19:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r22@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270214T143000Z
+DTEND:20270214T163000Z
+SUMMARY:🏐 ✈️ Ярославич (Ярославль) — Зенит
+ -Казань
+LOCATION:Ярославль
+DESCRIPTION:Суперлига\, 22 тур\nНачало: 17:30 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r23@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270217T160000Z
+DTEND:20270217T180000Z
+SUMMARY:🏐 ✈️ Белогорье (Белгород) — Зенит-
+ Казань
+LOCATION:Белгород
+DESCRIPTION:Суперлига\, 23 тур\nНачало: 19:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r24@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270220T110000Z
+DTEND:20270220T130000Z
+SUMMARY:🏐 ✈️ Кузбасс (Кемерово) — Зенит-Ка
+ зань
+LOCATION:Кемерово
+DESCRIPTION:Суперлига\, 24 тур\nНачало: 14:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r25@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270224T160000Z
+DTEND:20270224T180000Z
+SUMMARY:🏐 🏠 Зенит-Казань — МГТУ (Москва)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперлига\, 25 тур\nНачало: 19:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r26@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270227T140000Z
+DTEND:20270227T160000Z
+SUMMARY:🏐 🏠 Зенит-Казань — Динамо-Урал (Уф
+ а)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперлига\, 26 тур\nНачало: 17:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r27@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270303T153000Z
+DTEND:20270303T173000Z
+SUMMARY:🏐 ✈️ Горький (Нижний Новгород) — З
+ енит-Казань
+LOCATION:Нижний Новгород
+DESCRIPTION:Суперлига\, 27 тур\nНачало: 18:30 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r28@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270307T160000Z
+DTEND:20270307T180000Z
+SUMMARY:🏐 🏠 Зенит-Казань — Локомотив (Ново
+ сибирск)
+LOCATION:Центр волейбола «Санкт-Петербург»\,
+  Казань
+DESCRIPTION:Суперлига\, 28 тур\nНачало: 19:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r29@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270310T140000Z
+DTEND:20270310T160000Z
+SUMMARY:🏐 ✈️ Факел Ямал (Новый Уренгой) — З
+ енит-Казань
+LOCATION:Новый Уренгой
+DESCRIPTION:Суперлига\, 29 тур\nНачало: 17:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sl2027-r30@zenit-kazan-calendar
+DTSTAMP:20261213T022837Z
+DTSTART:20270313T140000Z
+DTEND:20270313T160000Z
+SUMMARY:🏐 ✈️ Газпром-Югра (Сургут) — Зенит-
+ Казань
+LOCATION:Сургут
+DESCRIPTION:Суперлига\, 30 тур\nНачало: 17:00 МСК\nИ
+ сточник: zenit-kazan.com/statistics/games/
+CATEGORIES:Волейбол
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Скоро матч Зенит-Казань
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
